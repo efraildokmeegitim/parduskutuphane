@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.env
+
+# Build / Distribution files
+build/
+dist/
+*.spec
+*.deb
+parduskutuphane_*_amd64/
+
+# Databases
+*.db
+*.sqlite3
+
+# Translations compiled files
+*.mo
+
+# IDEs / Editor specific
+.vscode/
+.idea/
+*.swp
+*~
+
+# Misc
+.DS_Store
